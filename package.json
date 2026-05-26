@@ -1,0 +1,15 @@
+{
+  "name": "qa-interview-task",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "api",
+    "e2e"
+  ],
+  "scripts": {
+    "api": "npm run start:dev --workspace=api",
+    "api:start": "npm run start --workspace=api",
+    "test:e2e": "npm run test --workspace=e2e",
+    "install:browser": "npx playwright install --with-deps chromium"
+  }
+}

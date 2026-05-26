@@ -1,0 +1,19 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+playwright-report/
+test-results/
+*.log
+.DS_Store
+.vscode/
+.idea/
+.code-review-graph/
+
+# Interviewer-only — never share with candidates
+INTERVIEWER_GUIDE.md
+.interviewer/
+*.interviewer.md
+candidate-notes/
+
